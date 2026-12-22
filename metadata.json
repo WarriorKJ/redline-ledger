@@ -1,0 +1,6 @@
+{
+  "name": "Redline Ledger",
+  "description": "Upload a Word document with tracked changes and generate a detailed change log report showing every exact edit, author, timestamp, and surrounding context.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
